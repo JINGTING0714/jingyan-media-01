@@ -3,15 +3,15 @@
   "repository": "JINGTING0714/jingyan-media-01",
   "id": "audio-01",
   "type": "audio",
-  "usedMB": 691.201,
+  "usedMB": 694.101,
   "targetMB": 700,
   "overflowToleranceMB": 10,
   "status": "active",
   "state": "active",
   "layout": "legacy-flat",
   "bucketSize": null,
-  "updatedAt": "2026-10-08T12:43:48.709Z",
-  "fileCount": 74,
+  "updatedAt": "2026-12-24T23:11:09.598Z",
+  "fileCount": 75,
   "firstMediaId": "music-000004",
-  "lastMediaId": "music-000077"
+  "lastMediaId": "music-000078"
 }
