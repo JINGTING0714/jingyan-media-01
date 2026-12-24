@@ -2554,9 +2554,9 @@
     "operationId": "audio:afddc651b899ca5130946ce200edf36bcbc7eb20f21a701ac115b44dc5910594",
     "sha256": "afddc651b899ca5130946ce200edf36bcbc7eb20f21a701ac115b44dc5910594",
     "sequence": 79,
-    "status": "cdn-pending",
+    "status": "complete",
     "sourceStatus": "complete",
-    "cdnStatus": "pending",
+    "cdnStatus": "published",
     "title": "66",
     "originalName": "66.mp3",
     "filename": "079-66.mp3",
@@ -2576,11 +2576,11 @@
     },
     "path": "music/079-66.mp3",
     "cdnPath": "/audio/079-66.mp3",
-    "url": null,
+    "url": "https://jingyan-media-cdn.jingyancdn.workers.dev/audio/079-66.mp3",
     "createdAt": "2026-12-24T23:18:38.975Z",
     "sourceCompletedAt": "2026-12-24T23:18:42.987Z",
-    "cdnPublishedAt": null,
-    "uploadedAt": null,
+    "cdnPublishedAt": "2026-12-24T23:18:51.920Z",
+    "uploadedAt": "2026-12-24T23:18:51.920Z",
     "uploader": null
   }
 ]
