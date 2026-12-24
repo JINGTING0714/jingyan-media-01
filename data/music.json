@@ -2520,7 +2520,7 @@
     "operationId": "audio:8c815ba57aeff9eede155fc86a7a461ae9435a106a7528b27f9c76ca51b677ac",
     "sha256": "8c815ba57aeff9eede155fc86a7a461ae9435a106a7528b27f9c76ca51b677ac",
     "sequence": 78,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "11",
