@@ -2514,5 +2514,39 @@
     "cdnPublishedAt": "2026-10-08T12:43:45.889Z",
     "uploadedAt": "2026-10-08T12:43:45.889Z",
     "uploader": null
+  },
+  {
+    "id": "music-000078",
+    "operationId": "audio:8c815ba57aeff9eede155fc86a7a461ae9435a106a7528b27f9c76ca51b677ac",
+    "sha256": "8c815ba57aeff9eede155fc86a7a461ae9435a106a7528b27f9c76ca51b677ac",
+    "sequence": 78,
+    "status": "pending",
+    "sourceStatus": "pending",
+    "cdnStatus": "pending",
+    "title": "11",
+    "originalName": "11.mp3",
+    "filename": "078-11.mp3",
+    "type": "audio",
+    "format": "mp3",
+    "sizeMB": 2.901,
+    "repository": {
+      "id": "audio-01",
+      "name": "jingyan-media-01",
+      "fullName": "JINGTING0714/jingyan-media-01"
+    },
+    "source": {
+      "repositoryId": "audio-01",
+      "repo": "JINGTING0714/jingyan-media-01",
+      "branch": "main",
+      "path": "music/078-11.mp3"
+    },
+    "path": "music/078-11.mp3",
+    "cdnPath": "/audio/078-11.mp3",
+    "url": null,
+    "createdAt": "2026-12-24T23:11:02.112Z",
+    "sourceCompletedAt": null,
+    "cdnPublishedAt": null,
+    "uploadedAt": null,
+    "uploader": null
   }
 ]
