@@ -2520,9 +2520,9 @@
     "operationId": "audio:8c815ba57aeff9eede155fc86a7a461ae9435a106a7528b27f9c76ca51b677ac",
     "sha256": "8c815ba57aeff9eede155fc86a7a461ae9435a106a7528b27f9c76ca51b677ac",
     "sequence": 78,
-    "status": "cdn-pending",
+    "status": "complete",
     "sourceStatus": "complete",
-    "cdnStatus": "pending",
+    "cdnStatus": "published",
     "title": "11",
     "originalName": "11.mp3",
     "filename": "078-11.mp3",
@@ -2542,11 +2542,11 @@
     },
     "path": "music/078-11.mp3",
     "cdnPath": "/audio/078-11.mp3",
-    "url": null,
+    "url": "https://jingyan-media-cdn.jingyancdn.workers.dev/audio/078-11.mp3",
     "createdAt": "2026-12-24T23:11:02.112Z",
     "sourceCompletedAt": "2026-12-24T23:11:06.975Z",
-    "cdnPublishedAt": null,
-    "uploadedAt": null,
+    "cdnPublishedAt": "2026-12-24T23:11:15.989Z",
+    "uploadedAt": "2026-12-24T23:11:15.989Z",
     "uploader": null
   }
 ]
