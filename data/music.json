@@ -2554,7 +2554,7 @@
     "operationId": "audio:afddc651b899ca5130946ce200edf36bcbc7eb20f21a701ac115b44dc5910594",
     "sha256": "afddc651b899ca5130946ce200edf36bcbc7eb20f21a701ac115b44dc5910594",
     "sequence": 79,
-    "status": "source-complete",
+    "status": "cdn-pending",
     "sourceStatus": "complete",
     "cdnStatus": "pending",
     "title": "66",
