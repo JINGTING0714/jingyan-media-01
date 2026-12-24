@@ -2582,5 +2582,39 @@
     "cdnPublishedAt": "2026-12-24T23:18:51.920Z",
     "uploadedAt": "2026-12-24T23:18:51.920Z",
     "uploader": null
+  },
+  {
+    "id": "music-000080",
+    "operationId": "audio:dee5ed2f592b7b5647a3fc0eb60da36306cf8237590ebdcb90157896feda857b",
+    "sha256": "dee5ed2f592b7b5647a3fc0eb60da36306cf8237590ebdcb90157896feda857b",
+    "sequence": 80,
+    "status": "pending",
+    "sourceStatus": "pending",
+    "cdnStatus": "pending",
+    "title": "22",
+    "originalName": "22.mp3",
+    "filename": "080-22.mp3",
+    "type": "audio",
+    "format": "mp3",
+    "sizeMB": 2.616,
+    "repository": {
+      "id": "audio-01",
+      "name": "jingyan-media-01",
+      "fullName": "JINGTING0714/jingyan-media-01"
+    },
+    "source": {
+      "repositoryId": "audio-01",
+      "repo": "JINGTING0714/jingyan-media-01",
+      "branch": "main",
+      "path": "music/080-22.mp3"
+    },
+    "path": "music/080-22.mp3",
+    "cdnPath": "/audio/080-22.mp3",
+    "url": null,
+    "createdAt": "2026-12-24T23:22:35.304Z",
+    "sourceCompletedAt": null,
+    "cdnPublishedAt": null,
+    "uploadedAt": null,
+    "uploader": null
   }
 ]
